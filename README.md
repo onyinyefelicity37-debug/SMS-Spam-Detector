@@ -92,3 +92,11 @@ Deployment link: To be added after deployment.
 
 ## 12. Conclusion
 This project demonstrates how Natural Language Processing and machine learning can be used to classify SMS messages. Logistic Regression achieved an accuracy of approximately 96.03% and was selected as the final model.
+
+
+Live Demo
+
+The SMS Spam Detector application is deployed on Streamlit Cloud.
+
+Try the application here:
+https://sms-spam-detector-m9gfkavsejxmwhbgpuemjo.streamlit.app/
